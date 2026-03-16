@@ -40,25 +40,6 @@ export const Counter = ({ initialValue = 0, className }: CounterProps) => {
         <Button
           variant="pastel-pink"
           size="lg"
-          aria-label="Decrement counter"
-          onClick={() => setCount((c) => c - 1)}
-        >
-          −
-        </Button>
-
-        <Button
-          variant="pastel-pink"
-          size="sm"
-          aria-label="Reset counter"
-          onClick={() => setCount(initialValue)}
-          className="text-pastel-pink-500 hover:text-pastel-pink-700"
-        >
-          Reset
-        </Button>
-
-        <Button
-          variant="pastel-pink"
-          size="lg"
           aria-label="Increment counter"
           onClick={() => setCount((c) => c + 1)}
         >
