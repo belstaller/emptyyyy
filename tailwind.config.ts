@@ -13,6 +13,20 @@ const config: Config = {
         'gradient-conic':
           'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
       },
+      colors: {
+        'pastel-pink': {
+          50:  '#fff0f5',
+          100: '#ffe0ec',
+          200: '#ffb3cc',
+          300: '#ff85ab',
+          400: '#ff6699',
+          500: '#ff4d88',
+          600: '#e6336e',
+          700: '#cc1a55',
+          800: '#99103d',
+          900: '#660827',
+        },
+      },
     },
   },
   plugins: [],

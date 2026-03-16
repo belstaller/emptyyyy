@@ -3,7 +3,7 @@ import { cn } from '@/lib/utils'
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   children: ReactNode
-  variant?: 'primary' | 'secondary' | 'outline' | 'ghost'
+  variant?: 'primary' | 'secondary' | 'outline' | 'ghost' | 'pastel-pink'
   size?: 'sm' | 'md' | 'lg'
 }
 
@@ -20,7 +20,8 @@ export const Button = ({
     primary: 'bg-blue-600 text-white hover:bg-blue-700',
     secondary: 'bg-gray-100 text-gray-900 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-100 dark:hover:bg-gray-700',
     outline: 'border border-gray-300 bg-transparent hover:bg-gray-100 dark:border-gray-600 dark:hover:bg-gray-800',
-    ghost: 'hover:bg-gray-100 dark:hover:bg-gray-800'
+    ghost: 'hover:bg-gray-100 dark:hover:bg-gray-800',
+    'pastel-pink': 'bg-pastel-pink-200 text-pastel-pink-900 border border-pastel-pink-300 hover:bg-pastel-pink-300 active:bg-pastel-pink-400 shadow-sm hover:shadow-md transition-shadow',
   }
   
   const sizes = {
