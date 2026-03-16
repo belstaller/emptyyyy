@@ -45,6 +45,14 @@ export const Counter = ({ initialValue = 0, className }: CounterProps) => {
         >
           +
         </Button>
+        <Button
+          variant="pastel-pink"
+          size="lg"
+          aria-label="Reset counter"
+          onClick={() => setCount(initialValue)}
+        >
+          Reset
+        </Button>
       </div>
     </div>
   )
